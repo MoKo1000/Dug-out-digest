@@ -84,6 +84,11 @@ article p{margin:0;color:var(--soft)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .src{background:#2f7a4c}}
 #names{background:light-dark(#f5b8c4,#4a1f2a)}
 #local{background:light-dark(#d4c6f2,#2c2346)}
+.sh{font:700 20px Inter,system-ui,sans-serif;margin:26px 0 12px}
+.sh:first-of-type{margin-top:0}
+.when{font-size:16px;font-weight:700;color:var(--red)}
+:root[data-theme=dark] .when{color:#ff8a80}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .when{color:#ff8a80}}
 #majors{background:light-dark(#bcdcc4,#173a25)}
 #minors{background:light-dark(#efc9a4,#45291a)}
 #sandlot{background:light-dark(#f7dc6f,#423812)}
@@ -132,8 +137,11 @@ footer{color:var(--soft);font-size:14px}
 
 <section class="band" id="local"><div class="wrap">
   <h2>Go see some baseball: New Jersey, New York and Denver</h2>
-  <p class="sub">Baseball things to do, even in the offseason. Check hours and dates on the link before you go.</p>
+  <p class="sub">Dated events from today out to three months, soonest first. Check the link before you go.</p>
+  <h3 class="sh">Coming up</h3>
   <div class="grid" id="g-local"></div>
+  <h3 class="sh">Anytime</h3>
+  <div class="grid" id="g-anytime"></div>
 </div></section>
 
 <footer class="band"><div class="wrap">Every story links to its source. Summaries are written for this page, so check the link for the full report.</div></footer>
@@ -165,10 +173,17 @@ names:[
  {t:"Good dog",h:"El Paso Chihuahuas",p:"The Padres' Triple-A team, with one of the funnier logos in the minors: a very fierce, very small dog.",u:"https://inkl.com/news/the-most-ridiculous-team-names-in-minor-league-baseball-ranked",s:"inkl"}
 ],
 local:[
+ {d:"Today, Sat. Dec. 12",t:"New Jersey",h:"Sports Card and TCG Show, Parsippany",p:"Evening card show at the Parsippany PAL, 5 to 10 pm.",u:"https://www.tcdb.com/CardShows.cfm",s:"TCDB"},
+ {d:"Through Sun. Dec. 13",t:"Denver",h:"Denver Card Show at the National Western",p:"Big sports and trading card show at the Livestock Center. Sunday hours 11 am to 5 pm, and general admission is free.",u:"https://denvercardshows.com/",s:"Denver Card Shows"},
+ {d:"Fri. Dec. 18",t:"New Jersey",h:"NJ Sports Card Convention, Freehold",p:"Card dealers and collectors take over iPlay America for the day, starting at 2 pm.",u:"https://www.tcdb.com/CardShows.cfm",s:"TCDB"},
+ {d:"Fri. Jan. 8",t:"New Jersey",h:"North Jersey Card Show, Wayne",p:"Friday night show at the Wayne PAL, 5 to 10 pm.",u:"https://www.tcdb.com/CardShows.cfm?MODE=Location&State=NJ&Country=United+States",s:"TCDB"},
+ {d:"Sat. Jan. 9 and Sun. Jan. 10",t:"Denver",h:"Colorado Collectors Forum",p:"Weekend card show at the Marriott Denver Tech Center. Saturday 10 to 5, Sunday 10 to 4.",u:"https://cardfinderlive.com/card-show-calendar/",s:"CardFinder Live"},
+ {d:"Sun. Jan. 10",t:"New Jersey",h:"The Big Show Card Show, Bridgewater",p:"All-day show at the Bridgewater Marriott, 9 am to 5 pm. Close to the Somerset Patriots' ballpark.",u:"https://www.cardshowtimes.com/new-jersey",s:"Card Show Times"},
+ {d:"Feb. 19 to 21",t:"Denver",h:"Denver Card Show returns",p:"The next big weekend at the Livestock Center. Some listings start it Thursday, Feb. 18, so confirm before you go.",u:"https://www.cardshowdirectory.com/card-shows/colorado/denver",s:"Card Show Directory"}
+],
+anytime:[
  {t:"New Jersey",h:"Yogi Berra Museum, Little Falls",p:"On the Montclair State campus, packed with Yogi's career and family memorabilia. Open Wednesday to Sunday, noon to 5.",u:"https://yogiberramuseum.org/?p=13016",s:"Yogi Berra Museum"},
  {t:"New York",h:"Yankee Stadium tours run all winter",p:"Classic tours go rain, snow or shine. Heads up: Monument Park isn't on the tour right now.",u:"https://www.mlb.com/yankees/ballpark/tours/public",s:"Yankees"},
- {t:"New Jersey, for the collectors",h:"Card shows: Parsippany tonight, Freehold Dec. 18",p:"Sports Card and TCG Show at Parsippany PAL, Sat. Dec. 12, 5 to 10 pm. NJ Sports Card Convention at iPlay America, Freehold, Fri. Dec. 18.",u:"https://www.tcdb.com/CardShows.cfm",s:"TCDB card show list"},
- {t:"Denver, this weekend",h:"Denver Card Show at the National Western",p:"Big sports and trading card show at the Livestock Center through Sunday, Dec. 13 (11 am to 5 pm). General admission is free.",u:"https://denvercardshows.com/",s:"Denver Card Shows"},
  {t:"Denver",h:"Coors Field tours, year-round",p:"Behind-the-scenes tours of the Rockies' ballpark run through the offseason. About 80 minutes, starting at Gate D.",u:"https://www.mlb.com/rockies/tickets/tours",s:"Rockies"},
  {t:"Denver",h:"National Ballpark Museum",p:"A block from Coors Field, it celebrates the classic ballparks built between 1909 and 1925.",u:"https://visitdenver.com/blog/post/ultimate-guide-coors-field-denver/",s:"Visit Denver"}
 ],
@@ -178,7 +193,7 @@ viral:[
 ]};
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 for(const k in S){
-  document.getElementById('g-'+k).innerHTML=S[k].map(c=>`<article><span class="tag">${esc(c.t)}</span><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p><a class="src" href="${esc(c.u)}" target="_blank" rel="noopener">Read at ${esc(c.s)}</a></article>`).join('');
+  document.getElementById('g-'+k).innerHTML=S[k].map(c=>`<article>${c.d?`<span class="when">${esc(c.d)}</span>`:''}<span class="tag">${esc(c.t)}</span><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p><a class="src" href="${esc(c.u)}" target="_blank" rel="noopener">Read at ${esc(c.s)}</a></article>`).join('');
 }
 }
 </script>
