@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Dugout Digest</title>
-<meta name="claude:search" content="A weekly baseball digest page for a family group chat. It covers major league news, quirky minor league announcements, sandlot and Banana Ball style baseball, and viral baseball videos. Each story has a short summary and a source link. Styled like a ballpark with a green outfield band and a hand-turned scoreboard.">
+<meta name="claude:search" content="A weekly baseball digest page for a family group chat. It covers major league news, quirky minor league announcements, ridiculous minor league team names and logos, sandlot and Banana Ball style baseball, viral baseball videos, and baseball things to do in New Jersey, New York and Denver. Each story has a short summary and a source link. Styled like a ballpark with a green outfield band and a hand-turned scoreboard.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Graduate&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -41,7 +41,7 @@ nav.scroll a:focus-visible{outline:2px solid #fff;outline-offset:2px}
       <p>Big league news, minor league weirdness, sandlot ball and the clips worth forwarding.</p>
       <span class="ed">Edition: Saturday, December 12, 2026</span>
       <nav class="scroll" aria-label="Sections">
-        <a href="#majors">Big leagues</a><a href="#minors">Minor league oddities</a><a href="#sandlot">Sandlot &amp; Banana Ball</a><a href="#viral">Viral</a>
+        <a href="#majors">Big leagues</a><a href="#minors">Minor league oddities</a><a href="#sandlot">Sandlot &amp; Banana Ball</a><a href="#names">Name game</a><a href="#viral">Viral</a><a href="#local">Go see some baseball</a>
       </nav>
     </div>
     <svg class="board" viewBox="0 0 420 300" role="img" aria-label="Scoreboard: lockout day 11, next bargaining session December 17, owners propose 154 games">
@@ -82,11 +82,8 @@ article p{margin:0;color:var(--soft)}
 .src:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
 :root[data-theme=dark] .src{background:#2f7a4c}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .src{background:#2f7a4c}}
-.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
-.acts a,.acts button{font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
-.acts a{background:var(--red);color:#fff;border:0}
-.acts button{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.acts a:focus-visible,.acts button:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+#names{background:light-dark(#f5b8c4,#4a1f2a)}
+#local{background:light-dark(#d4c6f2,#2c2346)}
 #majors{background:light-dark(#bcdcc4,#173a25)}
 #minors{background:light-dark(#efc9a4,#45291a)}
 #sandlot{background:light-dark(#f7dc6f,#423812)}
@@ -104,6 +101,12 @@ article{box-shadow:0 2px 6px rgb(0 0 0 / .12)}
   <h2>Minor league oddities</h2>
   <p class="sub">New names, new logos and the kind of branding only the minors would try. No stats, no prospects.</p>
   <div class="grid" id="g-minors"></div>
+</div></section>
+
+<section class="band" id="names"><div class="wrap">
+  <h2>The name game</h2>
+  <p class="sub">Real minor league teams with names and logos that sound made up. Every one of them is real.</p>
+  <div class="grid" id="g-names"></div>
 </div></section>
 
 <section class="band" id="sandlot"><div class="wrap">
@@ -127,6 +130,12 @@ article{box-shadow:0 2px 6px rgb(0 0 0 / .12)}
 footer{color:var(--soft);font-size:14px}
 </style>
 
+<section class="band" id="local"><div class="wrap">
+  <h2>Go see some baseball: New Jersey, New York and Denver</h2>
+  <p class="sub">Baseball things to do, even in the offseason. Check hours and dates on the link before you go.</p>
+  <div class="grid" id="g-local"></div>
+</div></section>
+
 <footer class="band"><div class="wrap">Every story links to its source. Summaries are written for this page, so check the link for the full report.</div></footer>
 
 <script>
@@ -147,6 +156,21 @@ minors:[
 sandlot:[
  {t:"Austin, Texas",h:"Sandlot Revolution: a batting cage with a philosophy",p:"An Eastside Austin cage and community project built around the sixth tool of baseball: fun. Cage time is $20 a half hour, BYOB, and there's a podcast on Spotify.",u:"https://sandlotrevolution.com",s:"sandlotrevolution.com"},
  {t:"Lockout winner?",h:"FanGraphs: Banana Ball is built for TikTok",p:"With MLB dark, Saturday's FanGraphs mailbag argues the Bananas are grabbing the attention big-league ball is leaving on the table. Think batting on stilts and a coach grilling hot dogs mid-game.",u:"https://blogs.fangraphs.com/fangraphs-weekly-mailbag-december-12-2026/",s:"FanGraphs"}
+],
+names:[
+ {t:"Name of the day",h:"Rocket City Trash Pandas",p:"The Double-A club in Alabama's Rocket City (the Huntsville area) named itself after raccoons. It topped one ranking of minor league baseball's most ridiculous names.",u:"https://inkl.com/news/the-most-ridiculous-team-names-in-minor-league-baseball-ranked",s:"inkl"},
+ {t:"Breakfast club",h:"Montgomery Biscuits",p:"A pro baseball team named after a buttery breakfast side. A staple of every funniest-names list.",u:"https://vice.com/en/article/a-definitive-list-of-the-funniest-names-in-minor-league-baseball",s:"Vice"},
+ {t:"Bird vs. burger",h:"Hub City Spartanburgers",p:"Their two mascots, a hamburger named Chuck and a parakeet named Sparkle, faced off in a ballpark election for team president.",u:"https://www.mlb.com/milb/news/minor-league-promotions-june-2026",s:"MLB.com"},
+ {t:"Logo of the day",h:"Akron RubberDucks",p:"The logo is an angry, evil-looking rubber duck with a tire tread mark behind it. Strange, and that's the point.",u:"https://medium.com/@kevin.michael.wyatt/top-35-minor-league-baseball-team-names-and-the-worst-one-463e39d260ae",s:"Medium"},
+ {t:"Good dog",h:"El Paso Chihuahuas",p:"The Padres' Triple-A team, with one of the funnier logos in the minors: a very fierce, very small dog.",u:"https://inkl.com/news/the-most-ridiculous-team-names-in-minor-league-baseball-ranked",s:"inkl"}
+],
+local:[
+ {t:"New Jersey",h:"Yogi Berra Museum, Little Falls",p:"On the Montclair State campus, packed with Yogi's career and family memorabilia. Open Wednesday to Sunday, noon to 5.",u:"https://yogiberramuseum.org/?p=13016",s:"Yogi Berra Museum"},
+ {t:"New York",h:"Yankee Stadium tours run all winter",p:"Classic tours go rain, snow or shine. Heads up: Monument Park isn't on the tour right now.",u:"https://www.mlb.com/yankees/ballpark/tours/public",s:"Yankees"},
+ {t:"New Jersey, for the collectors",h:"Card shows: Parsippany tonight, Freehold Dec. 18",p:"Sports Card and TCG Show at Parsippany PAL, Sat. Dec. 12, 5 to 10 pm. NJ Sports Card Convention at iPlay America, Freehold, Fri. Dec. 18.",u:"https://www.tcdb.com/CardShows.cfm",s:"TCDB card show list"},
+ {t:"Denver, this weekend",h:"Denver Card Show at the National Western",p:"Big sports and trading card show at the Livestock Center through Sunday, Dec. 13 (11 am to 5 pm). General admission is free.",u:"https://denvercardshows.com/",s:"Denver Card Shows"},
+ {t:"Denver",h:"Coors Field tours, year-round",p:"Behind-the-scenes tours of the Rockies' ballpark run through the offseason. About 80 minutes, starting at Gate D.",u:"https://www.mlb.com/rockies/tickets/tours",s:"Rockies"},
+ {t:"Denver",h:"National Ballpark Museum",p:"A block from Coors Field, it celebrates the classic ballparks built between 1909 and 1925.",u:"https://visitdenver.com/blog/post/ultimate-guide-coors-field-denver/",s:"Visit Denver"}
 ],
 viral:[
  {t:"Winter ball",h:"Victor Robles homers and taunts a Mets pitcher",p:"Fresh off a minor league deal with the Yankees, Robles went deep off Jefry Yan in the Dominican Winter League and celebrated way over the top toward the mound.",u:"https://sports.yahoo.com/mlb/articles/york-yankees-player-goes-viral-060500794.html",s:"Yahoo Sports"},
