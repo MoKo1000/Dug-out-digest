@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Dugout Digest</title>
-<meta name="claude:search" content="A weekly baseball digest page for a family group chat. It covers major league news, quirky minor league announcements, ridiculous minor league team names and logos, sandlot and Banana Ball style baseball, viral baseball videos, and baseball things to do in New Jersey, New York and Denver. Each story has a short summary and a source link. Styled like a ballpark with a green outfield band and a hand-turned scoreboard.">
+<meta name="claude:search" content="A weekly baseball digest page for a family group chat. It covers major league news, quirky minor league announcements, ridiculous minor league team names and logos, card and autograph collecting, baseball history and old ballparks, sandlot and Banana Ball style baseball, viral baseball videos, and baseball things to do in New Jersey, New York and Denver. Each story has a short summary and a source link. Styled like a ballpark with a green outfield band and a hand-turned scoreboard.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Graduate&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -41,7 +41,7 @@ nav.scroll a:focus-visible{outline:2px solid #fff;outline-offset:2px}
       <p>Big league news, minor league weirdness, sandlot ball and the clips worth forwarding.</p>
       <span class="ed">Edition: Saturday, December 12, 2026</span>
       <nav class="scroll" aria-label="Sections">
-        <a href="#majors">Big leagues</a><a href="#minors">Minor league oddities</a><a href="#sandlot">Sandlot &amp; Banana Ball</a><a href="#names">Name game</a><a href="#viral">Viral</a><a href="#local">Go see some baseball</a>
+        <a href="#majors">Big leagues</a><a href="#minors">Minor league oddities</a><a href="#sandlot">Sandlot &amp; Banana Ball</a><a href="#names">Name game</a><a href="#collect">Collector's corner</a><a href="#history">History</a><a href="#viral">Viral</a><a href="#local">Go see some baseball</a>
       </nav>
     </div>
     <svg class="board" viewBox="0 0 420 300" role="img" aria-label="Scoreboard: lockout day 11, next bargaining session December 17, owners propose 154 games">
@@ -84,6 +84,10 @@ article p{margin:0;color:var(--soft)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .src{background:#2f7a4c}}
 #names{background:light-dark(#f5b8c4,#4a1f2a)}
 #local{background:light-dark(#d4c6f2,#2c2346)}
+#collect{background:light-dark(#a5e3d0,#12392f)}
+#history{background:#4a2f1a;color:#fbefe0}
+#history .sub{color:#fbefe0}
+#history article{color:var(--ink)}
 .sh{font:700 20px Inter,system-ui,sans-serif;margin:26px 0 12px}
 .sh:first-of-type{margin-top:0}
 .when{font-size:16px;font-weight:700;color:var(--red)}
@@ -112,6 +116,18 @@ article{box-shadow:0 2px 6px rgb(0 0 0 / .12)}
   <h2>The name game</h2>
   <p class="sub">Real minor league teams with names and logos that sound made up. Every one of them is real.</p>
   <div class="grid" id="g-names"></div>
+</div></section>
+
+<section class="band" id="collect"><div class="wrap">
+  <h2>Collector's corner</h2>
+  <p class="sub">Baseball cards, signed Hall of Fame plaque postcards, autographs and memorabilia: what's new, what sold and what's coming.</p>
+  <div class="grid" id="g-collect"></div>
+</div></section>
+
+<section class="band" id="history"><div class="wrap">
+  <h2>History and old ballparks</h2>
+  <p class="sub">Clemente, the Negro Leagues, the Pacific Coast League, expansion, and the old ballparks still standing.</p>
+  <div class="grid" id="g-history"></div>
 </div></section>
 
 <section class="band" id="sandlot"><div class="wrap">
@@ -171,6 +187,21 @@ names:[
  {t:"Bird vs. burger",h:"Hub City Spartanburgers",p:"Their two mascots, a hamburger named Chuck and a parakeet named Sparkle, faced off in a ballpark election for team president.",u:"https://www.mlb.com/milb/news/minor-league-promotions-june-2026",s:"MLB.com"},
  {t:"Logo of the day",h:"Akron RubberDucks",p:"The logo is an angry, evil-looking rubber duck with a tire tread mark behind it. Strange, and that's the point.",u:"https://medium.com/@kevin.michael.wyatt/top-35-minor-league-baseball-team-names-and-the-worst-one-463e39d260ae",s:"Medium"},
  {t:"Good dog",h:"El Paso Chihuahuas",p:"The Padres' Triple-A team, with one of the funnier logos in the minors: a very fierce, very small dog.",u:"https://inkl.com/news/the-most-ridiculous-team-names-in-minor-league-baseball-ranked",s:"inkl"}
+],
+collect:[
+ {t:"Sold",h:"Josh Gibson signed photo goes for $356,700",p:"Gibson signed it in the 1940s for fellow Negro Leaguer Bill Yancey. It came out of Yancey's estate, opened at $50,000 and closed Dec. 6 at Robert Edward Auctions for about seven times that.",u:"https://sports.yahoo.com/collectibles/articles/1940s-josh-gibson-signed-photo-014912021.html",s:"Yahoo Sports"},
+ {t:"Plaque postcards",h:"Signed Ichiro plaque postcards are here",p:"The Hall of Fame shop now sells Ichiro autographed plaque postcards, in English ($349.99) and Japanese ($399.99) versions.",u:"https://shop.baseballhall.org/shop-by-category/collectibles/autographed-memorabilia/postcards/",s:"Hall of Fame shop"},
+ {t:"Postcard history",h:"Plaque postcards go back to the very first class",p:"Sepia postcards of the plaques were printed for the first induction in 1939. Collectors say chasing signed ones is a crash course in baseball history.",u:"https://sportscollectorsdigest.com/auctions/everything-you-ever-wanted-to-know-about-hall-of-f",s:"Sports Collectors Digest"},
+ {t:"Card drop",h:"Topps Black and White arrives Dec. 16",p:"A 120-card set built on black-and-white photography, sold only on Topps.com. Each hobby box promises five numbered parallels and one autograph.",u:"https://ripped.topps.com/2026-topps-black-and-white-baseball-top-cards-collectors-guide/",s:"Topps"},
+ {t:"Hobby gripe",h:"Topps Chrome Update sells out while fans wait in line",p:"Collectors sat in the online queue for the Dec. 9 drop and many got sellout messages before checking out.",u:"https://baseballamerica.com/stories/topps-chrome-update-sellout-sparks-frustration-among-baseball-card-collectors-makes-you-not-even-want-to-try",s:"Baseball America"}
+],
+history:[
+ {t:"Clemente",h:"Supreme Court passes on the Clemente license plate fight",p:"Roberto Clemente's three sons challenged Puerto Rico's use of his image on license plates and registration tags. On Nov. 9 the Court declined to hear it.",u:"https://www.usnews.com/news/top-news/articles/2026-11-09/us-supreme-court-rejects-dispute-over-roberto-clemente-license-plates-in-puerto-rico",s:"Reuters via US News"},
+ {t:"Negro Leagues",h:"Ryan Howard helps the Negro Leagues museum grow",p:"The Kansas City museum is raising $55 million for a new 30,000-square-foot home, with about $15 million in so far. Howard visited every offseason as a player.",u:"https://dailydigest.com/story/as-negro-leagues-baseball-museum-eyes-expansion-ryan-howard-lends-a-hand-1013036",s:"Daily Digest (NYT, SI)"},
+ {t:"Old ballparks, New Jersey",h:"Hinchliffe Stadium, Paterson",p:"A 1932 Art Deco park where the New York Black Yankees played and a teenage Larry Doby starred. Restored and home to the NJ Jackals, it's the only ballpark inside a national park.",u:"https://www.mlb.com/news/new-jersey-jackals-play-first-game-at-hinchliffe-stadium",s:"MLB.com"},
+ {t:"Pacific Coast League",h:"The PCL turns 124 on Dec. 29",p:"Founded Dec. 29, 1902. DiMaggio and Ted Williams starred in their hometowns, and in the 1950s the league got a special open classification as it pushed to become a third major league.",u:"https://milb.com/news/pacific-coast-league-overview",s:"MiLB.com"},
+ {t:"Expansion",h:"Expansion to 32 teams waits on the lockout",p:"Manfred wants two new teams, but not before a new labor deal. As of November there was no application process, and reports point to 2029 at the earliest.",u:"https://sportsfoundation.org/mlb-expansion/",s:"Sports Foundation"},
+ {t:"Old ballparks",h:"Rickwood Field is still hosting games",p:"Built in 1910, two years before Fenway, it's the oldest pro ballpark in the country. Pensacola beat Birmingham 23-4 there in May.",u:"https://www.mlb.com/cubs/news/rickwood-field-pensacola-birmingham-2026",s:"MLB.com"}
 ],
 local:[
  {d:"Today, Sat. Dec. 12",t:"New Jersey",h:"Sports Card and TCG Show, Parsippany",p:"Evening card show at the Parsippany PAL, 5 to 10 pm.",u:"https://www.tcdb.com/CardShows.cfm",s:"TCDB"},
