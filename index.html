@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Dugout Digest</title>
+<meta name="claude:search" content="A weekly baseball digest page for a family group chat. It covers major league news, quirky minor league announcements, sandlot and Banana Ball style baseball, and viral baseball videos. Each story has a short summary and a source link. Styled like a ballpark with a green outfield band and a hand-turned scoreboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf5,#0e1712);--ink:light-dark(#16231b,#eef0ea);--soft:light-dark(#4b5a50,#b7c2b9);--card:light-dark(#ffffff,#16241b);--line:light-dark(#e2e0d6,#27392d);--field:#17402a;--chalk:#f6f3ea;--red:#d22d2d;--clay:light-dark(#b8602e,#e08a55)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{overflow-x:hidden;max-width:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-wrap:break-word}
+h1,h2{font-family:Graduate,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--field);color:var(--chalk)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,56px)}
+.hero p{color:#cfe0d3;max-width:34em;margin:14px 0 0}
+.ed{display:inline-block;margin-top:18px;padding:6px 12px;border:1px solid #4f7a5d;border-radius:99px;font-size:14px;color:#e3eee5}
+.board{width:100%;height:auto;display:block}
+@media(max-width:720px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+nav.scroll{display:flex;gap:8px;margin-top:22px;flex-wrap:wrap}
+nav.scroll a{text-decoration:none;font-size:14px;font-weight:600;padding:9px 14px;border-radius:99px;background:#24563a;color:#fff}
+nav.scroll a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>The Dugout Digest</h1>
+      <p>Big league news, minor league weirdness, sandlot ball and the clips worth forwarding.</p>
+      <span class="ed">Edition: Saturday, December 12, 2026</span>
+      <nav class="scroll" aria-label="Sections">
+        <a href="#majors">Big leagues</a><a href="#minors">Minor league oddities</a><a href="#sandlot">Sandlot &amp; Banana Ball</a><a href="#viral">Viral</a>
+      </nav>
+    </div>
+    <svg class="board" viewBox="0 0 420 300" role="img" aria-label="Scoreboard: lockout day 11, next bargaining session December 17, owners propose 154 games">
+      <rect x="10" y="22" width="400" height="268" rx="6" fill="#0d2617"/>
+      <rect x="10" y="22" width="400" height="10" fill="#0a1f13"/>
+      <rect x="40" y="6" width="340" height="30" rx="4" fill="#f6f3ea"/>
+      <text x="210" y="27" text-anchor="middle" font-family="Graduate,Georgia,serif" font-size="17" fill="#17402a">LABOR WATCH</text>
+      <g font-family="Graduate,Georgia,serif" fill="#f6f3ea">
+        <text x="34" y="96" font-size="17">LOCKOUT DAY</text>
+        <text x="34" y="176" font-size="17">NEXT TALKS</text>
+        <text x="34" y="256" font-size="17">GAMES ON TABLE</text>
+      </g>
+      <g fill="#1d3a28"><rect x="250" y="58" width="140" height="58" rx="3"/><rect x="250" y="138" width="140" height="58" rx="3"/><rect x="250" y="218" width="140" height="58" rx="3"/></g>
+      <g font-family="Graduate,Georgia,serif" text-anchor="middle" fill="#ffffff">
+        <text x="320" y="101" font-size="34">11</text>
+        <text x="320" y="180" font-size="26">DEC 17</text>
+        <text x="320" y="261" font-size="34">154</text>
+      </g>
+      <line x1="34" y1="128" x2="390" y2="128" stroke="#24563a"/>
+      <line x1="34" y1="208" x2="390" y2="208" stroke="#24563a"/>
+      <circle cx="388" cy="40" r="26" fill="#f6f3ea" stroke="#d9d3c3" stroke-width="2"/>
+      <path d="M371 22 q10 18 0 36" fill="none" stroke="#d22d2d" stroke-width="2.2" stroke-dasharray="3 3"/>
+      <path d="M405 22 q-10 18 0 36" fill="none" stroke="#d22d2d" stroke-width="2.2" stroke-dasharray="3 3"/>
+    </svg>
+  </div>
+</header>
+
+<style>
+section h2{font-size:clamp(28px,4vw,38px)}
+.sub{color:var(--soft);margin:8px 0 22px;max-width:46em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.tag{font-size:13px;font-weight:700;color:var(--clay)}
+article h3{margin:0;font-size:19px;line-height:1.25}
+article p{margin:0;color:var(--soft)}
+.src{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--field);color:#fff;font-size:16px;font-weight:700;text-decoration:none}
+.src::after{content:"\2192";margin-left:8px}
+.src:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+:root[data-theme=dark] .src{background:#2f7a4c}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .src{background:#2f7a4c}}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.acts a,.acts button{font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+.acts a{background:var(--red);color:#fff;border:0}
+.acts button{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.acts a:focus-visible,.acts button:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+#majors{background:light-dark(#bcdcc4,#173a25)}
+#minors{background:light-dark(#efc9a4,#45291a)}
+#sandlot{background:light-dark(#f7dc6f,#423812)}
+#viral{background:light-dark(#b9d4f0,#16304a)}
+section .sub{color:var(--ink)}
+article{box-shadow:0 2px 6px rgb(0 0 0 / .12)}
+</style>
+<section class="band" id="majors"><div class="wrap">
+  <h2>Big leagues: the lockout froze everything</h2>
+  <p class="sub">Owners locked out the players on Dec. 2 over a salary cap. Here is where it stands and the deals that beat the buzzer.</p>
+  <div class="grid" id="g-majors"></div>
+</div></section>
+
+<section class="band alt" id="minors"><div class="wrap">
+  <h2>Minor league oddities</h2>
+  <p class="sub">New names, new logos and the kind of branding only the minors would try. No stats, no prospects.</p>
+  <div class="grid" id="g-minors"></div>
+</div></section>
+
+<section class="band" id="sandlot"><div class="wrap">
+  <h2>Sandlot &amp; Banana Ball</h2>
+  <p class="sub">Baseball played for the fun of it, and the circus filling the gap while MLB is dark.</p>
+  <div class="grid" id="g-sandlot"></div>
+</div></section>
+
+<section class="band alt" id="viral"><div class="wrap">
+  <h2>Viral this week</h2>
+  <p class="sub">The clips already making the rounds. Links go to the story with the video.</p>
+  <div class="grid" id="g-viral"></div>
+</div></section>
+
+<style>
+.debate{background:var(--red);color:#fff}
+.debate h2{font-size:clamp(26px,3.6vw,36px);max-width:22em}
+.debate p{max-width:40em;color:#ffe3e0;margin:12px 0 18px}
+.debate .acts a{background:#fff;color:var(--red)}
+.debate .acts button{color:#fff;border-color:#ffb3ab}
+footer{color:var(--soft);font-size:14px}
+</style>
+
+<footer class="band"><div class="wrap">Every story links to its source. Summaries are written for this page, so check the link for the full report.</div></footer>
+
+<script>
+{
+const S={
+majors:[
+ {t:"Lockout, day 11",h:"MLB locks out players in its 10th work stoppage",p:"The labor deal expired Dec. 2 and owners shut the doors, pushing for a salary cap. Free agency and trades are frozen until there's a new agreement.",u:"https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",s:"MLB.com"},
+ {t:"First talks",h:"Players reject a 154-game season",p:"At the first session on Dec. 10, MLB offered a shorter season plus a best-of-seven Division Series. The union passed. Next session is set for Dec. 17.",u:"https://thescore.com/mlb/news/3680521/report-mlbpa-rejects-proposal-for-154-game-season-with-expanded-playoffs",s:"theScore"},
+ {t:"Beat the buzzer",h:"Skubal to the Mets: 9 years, $450 million",p:"The biggest contract ever given to a pitcher landed in the final-week frenzy before the lockout.",u:"https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",s:"MLB.com"},
+ {t:"Paid in 2050",h:"Seiya Suzuki's Padres deal has money due until 2050",p:"His five-year, $110 million contract includes $21 million deferred, with the last payment in December 2050.",u:"https://www.washingtonpost.com/sports/mlb/",s:"Washington Post"},
+ {t:"Capitol Hill",h:"House members want answers from Manfred by Dec. 23",p:"A dozen House Democrats sent the commissioner a letter about the lockout, including a request for team financial details.",u:"https://www.nbcsports.com/mlb/news/mlb-lockout-tracker-latest-news-on-cba-negotiations",s:"NBC Sports"}
+],
+minors:[
+ {t:"Close to home",h:"RailRiders are now the Scranton/Wilkes-Barre Highlanders",p:"The Yankees' Triple-A club dropped RailRiders after 2026. Highlanders is a nod to what the Yankees were originally called.",u:"https://sports.yahoo.com/articles/local-baseball-team-unveils-name-204238941.html",s:"Yahoo Sports / WBRE"},
+ {t:"Fan nickname goes official",h:"Springfield Cardinals become the Ozarks Springbirds",p:"The Double-A Cardinals affiliate rebranded for 2027. Their radio announcer had been calling them the Springbirds on air for years.",u:"https://ballparkdigest.com/2026/10/07/goodbye-springfield-cardinals-hello-ozarks-springbirds/",s:"Ballpark Digest"},
+ {t:"Coming in 2027",h:"Wichita Wind Surge go full-time Turbo Tubs",p:"A one-time promo identity becomes the permanent name, with new uniforms, logos and a redesigned mascot experience.",u:"https://ballparkdigest.com/2026/06/08/new-for-2027-wichita-turbo-tubs/",s:"Ballpark Digest"}
+],
+sandlot:[
+ {t:"Austin, Texas",h:"Sandlot Revolution: a batting cage with a philosophy",p:"An Eastside Austin cage and community project built around the sixth tool of baseball: fun. Cage time is $20 a half hour, BYOB, and there's a podcast on Spotify.",u:"https://sandlotrevolution.com",s:"sandlotrevolution.com"},
+ {t:"Lockout winner?",h:"FanGraphs: Banana Ball is built for TikTok",p:"With MLB dark, Saturday's FanGraphs mailbag argues the Bananas are grabbing the attention big-league ball is leaving on the table. Think batting on stilts and a coach grilling hot dogs mid-game.",u:"https://blogs.fangraphs.com/fangraphs-weekly-mailbag-december-12-2026/",s:"FanGraphs"}
+],
+viral:[
+ {t:"Winter ball",h:"Victor Robles homers and taunts a Mets pitcher",p:"Fresh off a minor league deal with the Yankees, Robles went deep off Jefry Yan in the Dominican Winter League and celebrated way over the top toward the mound.",u:"https://sports.yahoo.com/mlb/articles/york-yankees-player-goes-viral-060500794.html",s:"Yahoo Sports"},
+ {t:"Traded at the deadline",h:"Shirtless trade dance goes viral",p:"Pitcher Carson Seymour was dealt from the Giants to the Blue Jays hours before the lockout. His wife posted him dancing with their dog. Now he can't even talk to his new team.",u:"https://www.forbes.com/sites/peterchawaga/2026/12/10/blue-jays-last-minute-trade-addition-responds-to-viral-reaction-video/",s:"Forbes"}
+]};
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+for(const k in S){
+  document.getElementById('g-'+k).innerHTML=S[k].map(c=>`<article><span class="tag">${esc(c.t)}</span><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p><a class="src" href="${esc(c.u)}" target="_blank" rel="noopener">Read at ${esc(c.s)}</a></article>`).join('');
+}
+}
+</script>
+</body>
+</html>
