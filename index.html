@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Dugout Digest</title>
-<meta name="claude:search" content="A weekly baseball digest page for a family group chat. It covers major league news, quirky minor league announcements, ridiculous minor league team names and logos, card and autograph collecting, baseball history and old ballparks, sandlot and Banana Ball style baseball, viral baseball videos, and baseball things to do in New Jersey, New York and Denver. Each story has a short summary and a source link. Styled like a ballpark with a green outfield band and a hand-turned scoreboard.">
+<meta name="claude:search" content="A weekly baseball digest page for a family group chat. It covers major league news, quirky minor league announcements, ridiculous minor league team names and logos, card and autograph collecting, baseball history and old ballparks, weekly highlights from favorite baseball X accounts, sandlot and Banana Ball style baseball, viral baseball videos, and baseball things to do in New Jersey, New York and Denver. Each story has a short summary and a source link. Styled like a ballpark with a green outfield band and a hand-turned scoreboard.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Graduate&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -41,7 +41,7 @@ nav.scroll a:focus-visible{outline:2px solid #fff;outline-offset:2px}
       <p>Big league news, minor league weirdness, sandlot ball and the clips worth forwarding.</p>
       <span class="ed">Edition: Saturday, December 12, 2026</span>
       <nav class="scroll" aria-label="Sections">
-        <a href="#majors">Big leagues</a><a href="#minors">Minor league oddities</a><a href="#sandlot">Sandlot &amp; Banana Ball</a><a href="#names">Name game</a><a href="#collect">Collector's corner</a><a href="#history">History</a><a href="#viral">Viral</a><a href="#local">Go see some baseball</a>
+        <a href="#majors">Big leagues</a><a href="#minors">Minor league oddities</a><a href="#sandlot">Sandlot &amp; Banana Ball</a><a href="#names">Name game</a><a href="#collect">Collector's corner</a><a href="#history">History</a><a href="#viral">Viral</a><a href="#feeds">Weekly feeds</a><a href="#local">Go see some baseball</a>
       </nav>
     </div>
     <svg class="board" viewBox="0 0 420 300" role="img" aria-label="Scoreboard: lockout day 11, next bargaining session December 17, owners propose 154 games">
@@ -88,6 +88,10 @@ article p{margin:0;color:var(--soft)}
 #history{background:#4a2f1a;color:#fbefe0}
 #history .sub{color:#fbefe0}
 #history article{color:var(--ink)}
+#feeds{background:#15202b;color:#e7edf3}
+#feeds .sub{color:#e7edf3}
+#feeds article{color:var(--ink)}
+.xl{background:transparent!important;color:var(--ink)!important;border:2px solid currentColor;margin-top:8px!important}
 .sh{font:700 20px Inter,system-ui,sans-serif;margin:26px 0 12px}
 .sh:first-of-type{margin-top:0}
 .when{font-size:16px;font-weight:700;color:var(--red)}
@@ -151,6 +155,12 @@ article{box-shadow:0 2px 6px rgb(0 0 0 / .12)}
 footer{color:var(--soft);font-size:14px}
 </style>
 
+<section class="band" id="feeds"><div class="wrap">
+  <h2>Weekly feeds</h2>
+  <p class="sub">The X accounts the group follows, with the week's highlights. Week of Dec. 6 to 12.</p>
+  <div class="grid" id="g-feeds"></div>
+</div></section>
+
 <section class="band" id="local"><div class="wrap">
   <h2>Go see some baseball: New Jersey, New York and Denver</h2>
   <p class="sub">Dated events from today out to three months, soonest first. Check the link before you go.</p>
@@ -206,6 +216,13 @@ history:[
  {t:"Expansion",h:"Raleigh keeps pitching for a team during the lockout",p:"A grassroots group, backed by Hurricanes owner Tom Dundon, is making the Triangle's case. North Carolina is the most populous state without an MLB team.",u:"https://abc11.com/post/raleigh-mlb-expansion-what-would-take-bring-team-nc/20118810/",s:"ABC11"},
  {t:"Old ballparks, PCL",h:"What happens to Salt Lake's old PCL ballpark",p:"With the Triple-A Bees gone to the suburbs, Salt Lake City is planning a new life for the Smith's Ballpark site. Don't expect much before 2028.",u:"https://ballparkdigest.com/2026/12/01/slc-continues-planning-smiths-ballpark-future/",s:"Ballpark Digest"}
 ],
+feeds:[
+ {t:"@JeffPassan",h:"Jeff Passan, ESPN's senior MLB insider",p:"This week: he reported Dusty Baker and Bruce Bochy were elected to the Hall of Fame (Dec. 6), plus his read on where the lockout goes from here.",u:"https://www.espn.com/contributor/jeff-passan",s:"ESPN",x:"https://x.com/JeffPassan"},
+ {t:"@TJStats",h:"Thomas Nestico's baseball charts and data",p:"This week: his 2026 fan sentiment survey went viral. 21.6% of fans picked Aaron Judge as the player they'd least like to see win a World Series, and 53.2% of Royals fans named Jazz Chisholm Jr. most disliked.",u:"https://x.com/TJStats/status/2130434845746819254",s:"the survey post",x:"https://x.com/TJStats"},
+ {t:"@BSmile",h:"Baseball by BSmile: restored and colorized vintage photos",p:"Baseball history posts and old photos brought back to life. We couldn't confirm this week's posts from here, so tap through to see them.",u:"https://x.com/BSmile",s:"X"},
+ {t:"@FiresideYankees",h:"Fireside Yankees, Empire Sports Media",p:"Daily Yankees news, rumors and hot takes from the podcast crew. We couldn't confirm this week's posts from here, so tap through to see them.",u:"https://x.com/FiresideYankees",s:"X"},
+ {t:"@GMBCSuperfan",h:"GMBC Superfan, author of The Early Shift",p:"A daily Pirates column posted on X, heavy on prospects and analytics. We couldn't confirm this week's posts from here, so tap through to see them.",u:"https://x.com/GMBCSuperfan",s:"X"}
+],
 local:[
  {d:"Today, Sat. Dec. 12",t:"New York",h:"Midtown Sports Card Show, Upper West Side",p:"Small show at Jefferson Towers, 700 Columbus Ave., 9 am to 2 pm. Admission is $2. Next one is Sat. Jan. 9.",u:"https://thecardshopfinder.com/shows/midtown-sports-card-show-new-york/",s:"CardShopFinder"},
  {d:"Through Sun. Dec. 13",t:"Denver",h:"Denver Card Show at the National Western",p:"Big card show at the Livestock Center. Free admission, $15 parking. Listings disagree on Sunday hours (one says 4 to 8 pm, another 11 to 5), so check first.",u:"https://thecardshopfinder.com/event/denver-card-show-december-denver-2026-12/",s:"CardShopFinder"},
@@ -227,7 +244,7 @@ viral:[
 ]};
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 for(const k in S){
-  document.getElementById('g-'+k).innerHTML=S[k].map(c=>`<article>${c.d?`<span class="when">${esc(c.d)}</span>`:''}<span class="tag">${esc(c.t)}</span><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p><a class="src" href="${esc(c.u)}" target="_blank" rel="noopener">Read at ${esc(c.s)}</a></article>`).join('');
+  document.getElementById('g-'+k).innerHTML=S[k].map(c=>`<article>${c.d?`<span class="when">${esc(c.d)}</span>`:''}<span class="tag">${esc(c.t)}</span><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p><a class="src" href="${esc(c.u)}" target="_blank" rel="noopener">${c.s==="X"?"Open "+esc(c.t)+" on X":"Read at "+esc(c.s)}</a>${c.x?`<a class="src xl" href="${esc(c.x)}" target="_blank" rel="noopener">Open ${esc(c.t)} on X</a>`:""}</article>`).join('');
 }
 }
 </script>
